@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "timestamp": "2025-11-25T04:11:07.461Z",
+  "url": "https://www.b25cheats.fun/",
+  "title": "B25 CHEATS - Fast Emote System",
+  "extractionMode": "raw",
+  "files": [
+    "index.html",
+    "styles.css",
+    "scripts.js"
+  ],
+  "skippedResources": [],
+  "notes": "Extracted using mode: raw",
+  "mode": "raw"
+}

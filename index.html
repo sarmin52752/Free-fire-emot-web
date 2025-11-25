@@ -1,0 +1,542 @@
+<html lang="en" style=""><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    <title>B25 CHEATS - Fast Emote System</title>
+    
+    <!-- Advanced Performance Optimization -->
+    <meta name="description" content="B25 CHEATS - Lightning Fast Emote Sending">
+    
+    <!-- Critical Resource Hints -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Inline Critical CSS for Instant Render -->
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);min-height:100vh;color:#fff}.container{max-width:1200px;margin:0 auto;padding:20px}.emote-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:15px;margin-top:20px}.emote-item{background:rgba(255,255,255,0.1);border-radius:12px;padding:15px;text-align:center;backdrop-filter:blur(10px);transition:transform .2s}.emote-item img{width:80px;height:80px;object-fit:contain;margin-bottom:10px}.lazy-emote-image{opacity:0;transition:opacity .3s}.lazy-emote-image.loaded{opacity:1}
+    </style>
+    
+    <!-- Defer Non-Critical CSS -->
+    <link rel="stylesheet" as="style" href="/static/style.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/static/style.css"></noscript>
+    
+    <!-- Font Awesome - Deferred -->
+    <link rel="stylesheet" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"></noscript>
+    
+    <!-- PWA Support -->
+    <link rel="manifest" href="/static/manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+
+<body style="">
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="container">
+        <header>
+            <h1>Welcome To B25 CHEATS</h1>
+            <!-- Social Links Section -->
+            <div class="social-links">
+                <a href="https://discord.gg/7PG6MF9wCN" target="_blank" class="social-button discord">
+                    <i class="fab fa-discord"></i> Join Discord
+                </a>
+                <a href="https://t.me/b25cheats" target="_blank" class="social-button telegram">
+                    <i class="fab fa-telegram-plane"></i> Join Telegram
+                </a>
+                <a href="https://www.youtube.com/@b25-cheats" target="_blank" class="social-button youtube">
+                    <i class="fab fa-youtube"></i> Subscribe YouTube
+                </a>
+                <a href="/creators" class="social-button creators">
+                    <i class="fas fa-star"></i> Our Creators
+                </a>
+            </div>
+        </header>
+        
+
+        <div class="input-section">
+            <div class="input-group">
+                <label for="server"><i class="fas fa-server"></i> Server:</label>
+                <select id="server" class="server-select">
+                    <option value="india">India Server</option>
+                    <option value="bangladesh">Bangladesh Server</option>
+                    <option value="pakistan">Pakistan Server</option>
+                    <option value="taiwan">Taiwan Server</option>
+                    <option value="thailand">Thailand Server</option>
+                    <option value="indonesia">Indonesia Server</option>
+                    <option value="emea">EMEA Server</option>
+                    <option value="brazil">Brazil Server</option>
+                    <option value="singapore">Singapore Server</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="team-code"><i class="fas fa-users"></i> Team Code:</label>
+                <input type="text" id="team-code" placeholder="Enter team code">
+            </div>
+            <div class="uid-grid">
+                <div class="input-group">
+                    <label for="uid1"><i class="fas fa-user"></i> UID 1:</label>
+                    <input type="text" class="uid-input" id="uid1" placeholder="Required">
+                </div>
+                 <div class="input-group">
+                    <label for="uid2"><i class="fas fa-user"></i> UID 2:</label>
+                    <input type="text" class="uid-input" id="uid2" placeholder="Optional">
+                </div>
+                 <div class="input-group">
+                    <label for="uid3"><i class="fas fa-user"></i> UID 3:</label>
+                    <input type="text" class="uid-input" id="uid3" placeholder="Optional">
+                </div>
+                 <div class="input-group">
+                    <label for="uid4"><i class="fas fa-user"></i> UID 4:</label>
+                    <input type="text" class="uid-input" id="uid4" placeholder="Optional">
+                </div>
+            </div>
+        </div>
+
+        <div class="result-display">
+            <h3>Result:</h3>
+            <pre id="result-box" class="api-url-box">Ready. Fill in the details and send an emote.</pre>
+        </div>
+
+        <div class="emote-list" id="emote-list">
+            
+            <div class="emote-item" data-emote-id="909000075" style="will-change:transform">
+                <img alt="Cobra Rising" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909000075.png">
+                <div class="emote-details">
+                    <p class="emote-name">Cobra Rising</p>
+                    <p class="emote-id">ID: 909000075</p>
+                </div>
+                <button class="send-button" data-emote-id="909000075">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909000063" style="will-change:transform">
+                <img alt="Ak Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909000063.png">
+                <div class="emote-details">
+                    <p class="emote-name">Ak Max</p>
+                    <p class="emote-id">ID: 909000063</p>
+                </div>
+                <button class="send-button" data-emote-id="909000063">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909035007" style="will-change:transform">
+                <img alt="Shotgun Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909035007.png">
+                <div class="emote-details">
+                    <p class="emote-name">Shotgun Max</p>
+                    <p class="emote-id">ID: 909035007</p>
+                </div>
+                <button class="send-button" data-emote-id="909035007">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909000068" style="will-change:transform">
+                <img alt="Scar Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909000068.png">
+                <div class="emote-details">
+                    <p class="emote-name">Scar Max</p>
+                    <p class="emote-id">ID: 909000068</p>
+                </div>
+                <button class="send-button" data-emote-id="909000068">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909000085" style="will-change:transform">
+                <img alt="XM8 Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909000085.png">
+                <div class="emote-details">
+                    <p class="emote-name">XM8 Max</p>
+                    <p class="emote-id">ID: 909000085</p>
+                </div>
+                <button class="send-button" data-emote-id="909000085">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909038012" style="will-change:transform">
+                <img alt="G18 Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909038012.png">
+                <div class="emote-details">
+                    <p class="emote-name">G18 Max</p>
+                    <p class="emote-id">ID: 909038012</p>
+                </div>
+                <button class="send-button" data-emote-id="909038012">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909035012" style="will-change:transform">
+                <img alt="AN94 Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909035012.png">
+                <div class="emote-details">
+                    <p class="emote-name">AN94 Max</p>
+                    <p class="emote-id">ID: 909035012</p>
+                </div>
+                <button class="send-button" data-emote-id="909035012">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909033002" style="will-change:transform">
+                <img alt="MP5 Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909033002.png">
+                <div class="emote-details">
+                    <p class="emote-name">MP5 Max</p>
+                    <p class="emote-id">ID: 909033002</p>
+                </div>
+                <button class="send-button" data-emote-id="909033002">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909051003" style="will-change:transform">
+                <img alt="N60 Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909051003.png">
+                <div class="emote-details">
+                    <p class="emote-name">N60 Max</p>
+                    <p class="emote-id">ID: 909051003</p>
+                </div>
+                <button class="send-button" data-emote-id="909051003">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909037011" style="will-change:transform">
+                <img alt="Fist Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909037011.png">
+                <div class="emote-details">
+                    <p class="emote-name">Fist Max</p>
+                    <p class="emote-id">ID: 909037011</p>
+                </div>
+                <button class="send-button" data-emote-id="909037011">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909000081" style="will-change:transform">
+                <img alt="M10 Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909000081.png">
+                <div class="emote-details">
+                    <p class="emote-name">M10 Max</p>
+                    <p class="emote-id">ID: 909000081</p>
+                </div>
+                <button class="send-button" data-emote-id="909000081">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909000090" style="will-change:transform">
+                <img alt="Famasa Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909000090.png">
+                <div class="emote-details">
+                    <p class="emote-name">Famasa Max</p>
+                    <p class="emote-id">ID: 909000090</p>
+                </div>
+                <button class="send-button" data-emote-id="909000090">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909049010" style="will-change:transform">
+                <img alt="P90 Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909049010.png">
+                <div class="emote-details">
+                    <p class="emote-name">P90 Max</p>
+                    <p class="emote-id">ID: 909049010</p>
+                </div>
+                <button class="send-button" data-emote-id="909049010">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909038010" style="will-change:transform">
+                <img alt="Thompson Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909038010.png">
+                <div class="emote-details">
+                    <p class="emote-name">Thompson Max</p>
+                    <p class="emote-id">ID: 909038010</p>
+                </div>
+                <button class="send-button" data-emote-id="909038010">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909033001" style="will-change:transform">
+                <img alt="M4A1 Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909033001.png">
+                <div class="emote-details">
+                    <p class="emote-name">M4A1 Max</p>
+                    <p class="emote-id">ID: 909033001</p>
+                </div>
+                <button class="send-button" data-emote-id="909033001">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909000098" style="will-change:transform">
+                <img alt="UMP Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909000098.png">
+                <div class="emote-details">
+                    <p class="emote-name">UMP Max</p>
+                    <p class="emote-id">ID: 909000098</p>
+                </div>
+                <button class="send-button" data-emote-id="909000098">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909040010" style="will-change:transform">
+                <img alt="New M40 Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909040010.png">
+                <div class="emote-details">
+                    <p class="emote-name">New M40 Max</p>
+                    <p class="emote-id">ID: 909040010</p>
+                </div>
+                <button class="send-button" data-emote-id="909040010">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909045001" style="will-change:transform">
+                <img alt="Parafal Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909045001.png">
+                <div class="emote-details">
+                    <p class="emote-name">Parafal Max</p>
+                    <p class="emote-id">ID: 909045001</p>
+                </div>
+                <button class="send-button" data-emote-id="909045001">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909042008" style="will-change:transform">
+                <img alt="WD Picker Max" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909042008.png">
+                <div class="emote-details">
+                    <p class="emote-name">WD Picker Max</p>
+                    <p class="emote-id">ID: 909042008</p>
+                </div>
+                <button class="send-button" data-emote-id="909042008">Send</button>
+            </div>
+            
+            <div class="emote-item" data-emote-id="909049012" style="will-change:transform">
+                <img alt="Open Fire" class="lazy-emote-image loaded" loading="lazy" decoding="async" width="80" height="80" src="/static/images/909049012.png">
+                <div class="emote-details">
+                    <p class="emote-name">Open Fire</p>
+                    <p class="emote-id">ID: 909049012</p>
+                </div>
+                <button class="send-button" data-emote-id="909049012">Send</button>
+            </div>
+            
+        </div>
+        
+        <!-- Load More Section -->
+        <div style="text-align:center;margin:30px 0">
+            <button id="load-more-btn" class="send-button" style="padding: 15px 40px; font-size: 16px; display: inline-block;">
+                Load More Emotes (<span id="remaining-count">292</span>)
+            </button>
+            <p id="loading-indicator" style="color:#fff;display:none">
+                <i class="fas fa-spinner fa-spin"></i> Loading...
+            </p>
+        </div>
+        
+        <script>
+            const totalEmotes = 312;
+            let currentOffset = 20;
+        </script>
+
+
+    <script>
+        // ===== ULTRA-FAST SERVICE WORKER FOR INSTANT CACHING =====
+        if ('serviceWorker' in navigator) {
+            // Register immediately (don't wait for load event)
+            navigator.serviceWorker.register('/static/sw-fast.js')
+                .then(reg => {
+                    // Update on reload
+                    reg.update();
+                    console.log('⚡ Fast SW active');
+                })
+                .catch(err => console.log('SW failed:', err));
+        }
+
+        // ===== SCRIPT FOR SENDING EMOTES =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const emoteListContainer = document.querySelector('.emote-list');
+            const resultBox = document.getElementById('result-box');
+
+            if (!emoteListContainer) return;
+
+            emoteListContainer.addEventListener('click', function(event) {
+                if (event.target.classList.contains('send-button')) {
+                    const sendButton = event.target;
+                    
+                    const server = document.getElementById('server').value;
+                    const teamCode = document.getElementById('team-code').value.trim();
+                    const emoteId = sendButton.getAttribute('data-emote-id');
+                    
+                    const uidInputs = document.querySelectorAll('.uid-input');
+                    const uids = [];
+                    uidInputs.forEach(input => {
+                        const uidValue = input.value.trim();
+                        if (uidValue) {
+                            uids.push(uidValue);
+                        }
+                    });
+
+                    if (!server) {
+                        resultBox.textContent = 'Error: Please select a server.';
+                        return;
+                    }
+                    if (!teamCode) {
+                        resultBox.textContent = 'Error: Please enter a team code.';
+                        return;
+                    }
+                    if (uids.length === 0) {
+                        resultBox.textContent = 'Error: Please enter at least one UID.';
+                        return;
+                    }
+                    
+                    resultBox.textContent = 'Sending request...';
+                    sendButton.disabled = true;
+                    sendButton.textContent = 'Sending...';
+
+                    const payload = {
+                        server: server,
+                        team_code: teamCode,
+                        emote_id: emoteId,
+                        uids: uids
+                    };
+                    
+                    fetch('/send_emote', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify(payload)
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        resultBox.textContent = JSON.stringify(data, null, 2); 
+                    })
+                    .catch(error => {
+                        console.error('Fetch Error:', error);
+                        resultBox.textContent = 'Error communicating with the server. See console for details.';
+                    })
+                    .finally(() => {
+                        sendButton.disabled = false;
+                        sendButton.textContent = 'Send';
+                    });
+                }
+            });
+        });
+
+        // ===== ULTRA-FAST LAZY LOADING WITH ADVANCED CACHING =====
+        (function() {
+            'use strict';
+            
+            // Use requestIdleCallback for non-critical work
+            const scheduleWork = window.requestIdleCallback || window.setTimeout;
+            
+            // Aggressive Intersection Observer with 0ms delay
+            const imageObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        const imgSrc = img.dataset.src;
+                        
+                        if (imgSrc && !img.src) {
+                            // Instant load - no delay
+                            img.src = imgSrc;
+                            img.classList.add('loaded');
+                            img.removeAttribute('data-src');
+                            
+                            // Cache in localStorage (non-blocking)
+                            scheduleWork(() => {
+                                try {
+                                    sessionStorage.setItem('img_' + imgSrc, '1');
+                                } catch(e) {}
+                            });
+                            
+                            imageObserver.unobserve(img);
+                        }
+                    }
+                });
+            }, {
+                rootMargin: '200px', // Load even earlier
+                threshold: 0.01 // Load as soon as visible
+            });
+            
+            // Start observing immediately (no DOMContentLoaded wait)
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initImages);
+            } else {
+                initImages();
+            }
+            
+            function initImages() {
+                // Use querySelectorAll but process in batches
+                const images = document.querySelectorAll('.lazy-emote-image');
+                
+                // Load first 10 images immediately (above fold)
+                for (let i = 0; i < Math.min(10, images.length); i++) {
+                    const img = images[i];
+                    const src = img.dataset.src;
+                    if (src) {
+                        img.src = src;
+                        img.classList.add('loaded');
+                        img.removeAttribute('data-src');
+                    }
+                }
+                
+                // Observe rest for lazy loading
+                for (let i = 10; i < images.length; i++) {
+                    imageObserver.observe(images[i]);
+                }
+            }
+        })();
+
+        // ===== LOAD MORE EMOTES ON DEMAND (EXTREME OPTIMIZATION) =====
+        (function() {
+            const loadMoreBtn = document.getElementById('load-more-btn');
+            const loadingIndicator = document.getElementById('loading-indicator');
+            const remainingCount = document.getElementById('remaining-count');
+            const emoteList = document.getElementById('emote-list');
+            
+            // Show load more button if there are more emotes
+            if (currentOffset < totalEmotes) {
+                const remaining = totalEmotes - currentOffset;
+                remainingCount.textContent = remaining;
+                loadMoreBtn.style.display = 'inline-block';
+            }
+            
+            loadMoreBtn.addEventListener('click', async function() {
+                loadMoreBtn.style.display = 'none';
+                loadingIndicator.style.display = 'block';
+                
+                try {
+                    const response = await fetch(`/api/load_more_emotes?offset=${currentOffset}&limit=50`);
+                    const data = await response.json();
+                    
+                    if (data.status === 'success' && data.emotes.length > 0) {
+                        // Add new emotes to the list
+                        data.emotes.forEach(emote => {
+                            const emoteItem = document.createElement('div');
+                            emoteItem.className = 'emote-item';
+                            emoteItem.setAttribute('data-emote-id', emote.id);
+                            emoteItem.style.willChange = 'transform';
+                            
+                            emoteItem.innerHTML = `
+                                <img data-src="/static/images/${emote.image}" 
+                                     alt="${emote.name}" 
+                                     class="lazy-emote-image" 
+                                     loading="lazy" 
+                                     decoding="async"
+                                     width="80"
+                                     height="80">
+                                <div class="emote-details">
+                                    <p class="emote-name">${emote.name}</p>
+                                    <p class="emote-id">ID: ${emote.id}</p>
+                                </div>
+                                <button class="send-button" data-emote-id="${emote.id}">Send</button>
+                            `;
+                            
+                            emoteList.appendChild(emoteItem);
+                        });
+                        
+                        // Update offset
+                        currentOffset += data.emotes.length;
+                        
+                        // Initialize lazy loading for new images
+                        const newImages = document.querySelectorAll('.lazy-emote-image:not([src])');
+                        newImages.forEach(img => {
+                            const src = img.dataset.src;
+                            if (src) {
+                                img.src = src;
+                                img.classList.add('loaded');
+                                img.removeAttribute('data-src');
+                            }
+                        });
+                        
+                        // Show button again if more emotes available
+                        if (data.has_more) {
+                            const remaining = totalEmotes - currentOffset;
+                            remainingCount.textContent = remaining;
+                            loadMoreBtn.style.display = 'inline-block';
+                        }
+                    }
+                } catch (error) {
+                    console.error('Failed to load more emotes:', error);
+                    alert('Failed to load more emotes. Please try again.');
+                    loadMoreBtn.style.display = 'inline-block';
+                } finally {
+                    loadingIndicator.style.display = 'none';
+                }
+            });
+        })();
+
+        // ===== HILTOP POPUNDER AD =====
+        (function() {
+            var script = document.createElement('script');
+            script.async = true;
+            script.dataset.cfasync = 'false';
+            script.src = 'https://poweredby.jads.co/js/jads.js';
+            script.dataset.admpid = 'sk-ws-01-J19E7GxKcniZrjq7tL2DxEanzEf2TMhvK3Z1phmJ2esIu2oZEwN6xv1Oj4SJZOOBxR9yTunp_BZhEqyyVlCmLouFZILAow';
+            document.body.appendChild(script);
+        })();
+    </script>
+
+</div><script async="" data-cfasync="false" src="https://poweredby.jads.co/js/jads.js" data-admpid="sk-ws-01-J19E7GxKcniZrjq7tL2DxEanzEf2TMhvK3Z1phmJ2esIu2oZEwN6xv1Oj4SJZOOBxR9yTunp_BZhEqyyVlCmLouFZILAow"></script><div id="t447l77bbt" style="border: 0px; padding: 0px; margin: 0px; width: 1px; height: 1px; display: inline-block; clear: none; position: absolute; left: -421.022px; top: 2283.61px;"></div></body></html>
